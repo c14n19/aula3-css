@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:bode-box;
+    font-family:'Poppins',sans-serif;
+}
+/* Fundo agora com um tom de azul royal bem escuro para um app e música*/
+body{
+    display:flex;
+    justify-content: center;
+    min-width:100vh;
+    background:#000092;
+}
+.container{
+    Display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap: wrap;
+    max-width:1200px;
+}
+.container .card{
+    position:relative;
+    width:320px;
+    height:440px;
+    /*sombras ajustadas para um brilho sutil*/
+    box-shadow: inset 5px 5px 5px rgba(0,0,0,0.4), inset -5px -5px 15px rgba(255,255,255,0.05), 5px 5px 15px rgba(0,0,0.50);
+    border-radius:15px;
+    margin: 30px;
+}
+.container .card .box{
+    position:absolute;
+    left:20px;
+    right:20px;
+    bottom:20px;
+    background: rgb(1, 44, 145);
+    border:1px solid #ffffff;
+    border-radius:15px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    transition: 0.5s;
+}
+/*Gradiente musical neon no houver(roxo para ciano)*/
+.container .card:hover .box{
+    transform: translateY(-50px);
+    background:linear-gradient(45deg, #0049dc, #3468e0);
+    box-shadow: 0 15px 35px rgba(255, 0, 0, 0.485);
+}
